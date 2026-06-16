@@ -1,0 +1,7 @@
+{
+  "name": "ProPortrait AI",
+  "description": "Transform physical photos into professional business headshots using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
